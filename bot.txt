@@ -1,0 +1,206 @@
+================================================================================
+RANGKUMAN DETAIL FITUR: DISCORD DASHBOARD (DYNO) & LIVE STREAM PANEL (BOTRIX)
+================================================================================
+
+1. DASHBOARD SERVER DISCORD (REFERENSI DYNO)
+--------------------------------------------------------------------------------
+A. HALAMAN DASHBOARD (SERVER INFO & BOT SETTINGS)
+- Header & Server Info :
+  * Nama/avatar server (contoh: Matias VS Everybody), akun aktif (contoh:
+    @bebek.9), pemilih bahasa (contoh: us EN).
+  * Ringkasan statistik server: Members (contoh: 105), Categories (contoh: 3),
+    Text Channels (contoh: 20), Voice Channels (contoh: 6), Roles (contoh: 10).
+  * Tombol aksi cepat: Copy Server ID dan View Server Stats.
+- Bot Settings :
+  * Disable warnings for disabled commands/modules : Menekan pesan peringatan
+    ketika command atau modul yang sedang nonaktif dipanggil.
+  * Command Prefix : Awalan perintah teks bot di server (contoh: ?).
+  * Nickname : Nama panggilan/nickname bot di server (contoh: Dyno).
+  * Manager Roles : Role tambahan selain Owner/Administrator yang diizinkan
+    mengelola bot/dashboard (contoh: BOT, Orang Lebih Dalam).
+  * Updates Channel : Channel khusus untuk menerima update/notifikasi bot
+    (contoh: bot-command).
+  * Timezone : Zona waktu server (contoh: Asia/Jakarta).
+
+B. HALAMAN STATS (ANALITIK & PERTUMBUHAN SERVER)
+- Filter & Kontrol :
+  * Pilihan rentang waktu: Today, 7 days, 30 days, 90 days (dengan label
+    Premium pada rentang tertentu).
+  * Opsi perbandingan dengan periode sebelumnya dan Export CSV.
+- Catatan Perhitungan :
+  * Pesan dan chat aktif mengecualikan bot.
+  * Penghitungan hari mengikuti timezone server (contoh: Asia/Jakarta),
+    disertai catatan sejak kapan data statistik dikumpulkan (contoh: sejak
+    Nov 13, 2026).
+- Kartu Metrik Utama :
+  * Members (beserta jumlah yang sedang online, contoh: 103 dan 23 online).
+  * Joined, Left, Net growth.
+  * Messages, Avg. daily active chatters.
+  * Automod actions, Mod actions.
+  * Dilengkapi indikator persentase perubahan.
+- Grafik :
+  * Grafik Member Count dan grafik Joins and Leaves.
+
+C. HALAMAN MODULES & DAFTAR FITUR DISCORD
+- Pola Umum : Setiap modul memiliki toggle aktif/nonaktif dan tombol
+  Settings untuk masuk ke halaman konfigurasi detail, ditambah navigasi
+  sidebar (Dashboard, Stats, Commands, Server Listing, Logs, Modules) serta
+  pengelompokan kategori di bawahnya (seperti Moderation).
+- Moderasi & Keamanan Server :
+  * Moderation : Mengaktifkan command moderasi dan log tindakan moderator.
+  * Automod : Moderasi otomatis untuk menyaring pelanggaran/spam secara
+    real-time.
+  * Action Log : Pencatatan log event/aktivitas server yang dapat
+    dikustomisasi.
+  * Auto Delete : Menghapus pesan otomatis berdasarkan filter/aturan tertentu.
+  * Auto Purge : Menghapus pesan dalam channel secara berkala pada waktu yang
+    diatur.
+  * Autoban : Pemblokiran member otomatis berdasarkan aturan tertentu.
+  * Slowmode : Membatasi seberapa sering member bisa mengirim pesan di channel.
+- Manajemen Member & Role :
+  * Welcome : Pesan sambutan otomatis saat member baru masuk server dengan
+    berbagai opsi tampilan.
+  * Announcements : Pengumuman otomatis untuk event join, leave, atau ban.
+  * Autoroles : Pemberian role otomatis saat join, role terjadwal (timed),
+    atau role yang bisa diambil sendiri (joinable).
+  * Reaction Roles : Member bisa mengambil atau melepas role sendiri melalui
+    reaksi emoji pada pesan.
+- Command, Otomasi & Utilitas Pesan :
+  * Custom Commands : Membuat perintah kustom buatan admin dengan berbagai opsi
+    dan variabel.
+  * Autoresponder : Membalas otomatis ketika ada kata/pemicu teks tertentu.
+  * Tags : Memungkinkan user atau role tertentu membuat dan memanggil cuplikan
+    informasi cepat.
+  * Auto Message : Mengirim pesan terjadwal secara otomatis ke channel tertentu.
+  * Message Embedder : Membuat, mengatur, dan mengedit pesan berformat embed.
+- Engagement, Komunitas & Integrasi :
+  * Levels : Sistem leveling & XP untuk keaktifan member di server.
+  * Points : Sistem poin per server dengan fitur tambah/kurang poin oleh admin,
+    leaderboard, dan reward role.
+  * Tickets : Sistem tiket bantuan berbasis panel dashboard, channel privat,
+    transkrip, dan aksi staf.
+  * Forms : Membuat form pertanyaan di dashboard agar member bisa mengisi dan
+    mengirim jawaban langsung ke server Discord.
+  * Voice Text Linking : Membuka channel teks otomatis saat user masuk ke voice
+    channel.
+  * Reddit : Langganan notifikasi postingan baru dari subreddit tertentu ke
+    Discord.
+
+
+2. PANEL LIVE STREAM (REFERENSI BOTRIX )
+--------------------------------------------------------------------------------
+- Navigasi & Struktur Panel :
+  * Indikator platform aktif (contoh: Platform: Youtube) serta menu samping:
+    Alerts, Widgets, Chat Bot, Profile, Loyalty, Integrations, Mini-Games,
+    Interaction (NEW), Sub-Users (BETA), Referrals, Documentation, dan
+    Get Support.
+
+A. ALERTS (/panel/alerts)
+- Widget URL & Keamanan : URL khusus untuk ditempel sebagai browser source di
+  OBS/Streamlabs, dilengkapi tombol Copy, Advanced settings, serta peringatan
+  agar link tidak dibagikan ke publik atau ditempel di chat.
+- Tombol Test Alert : Uji coba langsung event Member, Tip/Donate, Subscription,
+  Super Chat, Jewels, dan Gift Sub.
+- Tab & Pengaturan Event : Tab pengaturan per event (Subscription, Super Chat,
+  Tip/Donate, Member, Gifted Member, Jewels) dengan opsi Active alert dan
+  Style (contoh: Compact).
+- Catatan Limitasi YouTube : Alert tertentu (seperti Subscription) hanya
+  terpicu untuk public subscriptions, dan penambahan 1 new subscriber tidak
+  selalu memicu alert jika mayoritas penonton menyembunyikan status
+  langganan mereka.
+
+B. WIDGET GALLERY (/panel/widget)
+- Activity Feed : Memantau dan mengelola event terbaru (seperti follows dan
+  donations), termasuk fitur replay alert, mute, pause, dan skip langsung dari
+  widget.
+- Chat Overlay : Menampilkan live chat channel ke layar siaran.
+- CloudTTS (Beta V3) : Membacakan pesan secara lantang dengan suara cloud tanpa
+  bergantung penuh pada PC (cocok untuk IRL stream, mobile setup,
+  multi-device, atau OBS dengan Control audio via OBS; mendukung bahasa
+  seperti US, BR, ES, FR, TR, RU, DE, dan PL).
+- Donation Goal : Menampilkan target donasi di layar agar penonton melihat
+  progresnya.
+- Emote Combo : Menampilkan combo emote ketika emote yang sama dikirim berulang
+  kali untuk memancing interaksi chat.
+- End Credits : Menampilkan follows, subs, dan donations dari widget alert
+  dalam format end credits.
+
+C. CHAT BOT (/panel/bot)
+- Tab Navigasi : Terbagi menjadi Moderation, Name (berlabel bintang/premium),
+  Commands, Timers, dan Extras.
+- Proteksi Chat (Tab Moderation) : Masing-masing memiliki toggle aktif/nonaktif
+  dan tombol Configure:
+  * Caps protection : Membatasi pesan spam berhuruf kapital semua.
+  * Link protection : Menghapus pesan yang mengandung link.
+  * Emote protection : Menghapus pesan dengan emote berlebihan.
+  * Symbol protection : Menghapus pesan dengan simbol berlebihan.
+  * Bad words protection : Melarang penggunaan kata-kata tertentu di chat.
+- Catatan Deteksi Stream YouTube : Pada YouTube, bot hanya bisa mendeteksi
+  stream yang berstatus public dan sudah live (tidak bisa masuk ke stream
+  private, unlisted, atau scheduled yang belum dimulai).
+
+D. PROFILE (/panel/profile)
+- Identitas & Platform : Menampilkan profil aktif (contoh: @bebekqiu9, rank
+  Normal, platform Youtube, broadcast language EN), status koneksi Discord
+  (contoh: @goblokers), serta tombol Sign In untuk Twitch, Kick, dan TikTok.
+- Donations & What's New : Pengaturan Donation link serta feed pembaruan
+  fitur (terlihat catatan Oct 27 - Improvement: Overlays: easier editing and
+  a shared media gallery).
+
+
+3. PEMISAHAN FITUR: DISCORD VS LIVE STREAM (CUSTOM COMMANDS & TIMERS)
+--------------------------------------------------------------------------------
+A. MENGAPA HARUS DIPISAH?
+- Sumber pemicu & output : Discord memakai event server/channel dan format
+  pesan/embed; Live Stream memakai live chat streaming (YouTube/Twitch) yang
+  cepat dengan format teks polos ringkas.
+- Konteks data : Discord memiliki data guild, role, channel, dan member; Live
+  Stream memiliki konteks siaran (status live/offline, viewer, uptime, judul/
+  kategori).
+- Cooldown & aturan jalan : Discord memakai izin role/channel & cooldown per
+  user/channel; Live Stream lebih ketat pada cooldown agar chat tidak spam
+  serta umumnya aktif saat stream sedang live.
+
+B. CUSTOM COMMANDS
+- Discord :
+  * Trigger : Prefix command (?cmd) atau slash command di channel Discord.
+  * Output : Pesan teks dan/atau Embed ke channel tertentu.
+  * Variabel contoh : {user}, {user.mention}, {channel}, {server}, {args}.
+  * Kontrol : Izin role/channel, cooldown per user/channel, aktif saat modul
+    nyala.
+- Live Stream (YouTube / Twitch) :
+  * Trigger : Command di live chat (!discord, !specs, !yt).
+  * Output : Teks polos singkat langsung ke live chat stream.
+  * Variabel contoh : {user}, {channel}, {uptime}, {game}, {count}.
+  * Kontrol : Umumnya aktif saat stream public & live, cooldown ketat agar
+    tidak spam, izin mod/VIP/member.
+
+C. TIMERS / AUTO MESSAGE
+- Discord :
+  * Jadwal : Interval waktu atau jadwal cron pada server.
+  * Tujuan : Channel pengumuman/info server.
+  * Format : Teks biasa atau Embed terjadwal.
+  * Variabel contoh : {server}, {channel}, {time}, {memberCount}.
+- Live Stream (YouTube / Twitch) :
+  * Jadwal : Interval menit atau minimal jumlah baris chat saat live stream
+    berjalan.
+  * Tujuan : Live chat stream (info rules, link, jadwal, sosmed).
+  * Format : Teks polos ringkas.
+  * Aturan jalan : Sebaiknya hanya jalan saat stream live dan ada aktivitas
+    chat agar tidak nyepam chat sepi.
+
+
+4. PENYELARASAN KE PROYEK ASSISTEN PLENGER (f:\matiasbot)
+--------------------------------------------------------------------------------
+- Buat pusat toggle aktif/nonaktif modul ala halaman Modules dengan tombol
+  Settings ke halaman konfigurasi detail, dipadukan dengan Bot Settings
+  (prefix, nickname bot, manager roles, updates channel, timezone) dan
+  metrik Server Stats.
+- Pisahkan scope engine dan tab UI antara Discord dan Live Stream (khususnya
+  pada Custom Commands dan Timers) agar tidak saling tercampur dengan
+  StreamAssistant / fitur stream.
+- Jika membangun Alerts atau Widgets (Chat Overlay, Donation Goal, Activity
+  Feed, TTS), pisahkan URL/token browser source per user/channel dan beri
+  peringatan keamanan agar tidak dibagikan sembarangan.
+================================================================================
+```[cite: 1, 2, 3, 4, 5, 6, 7, 8]

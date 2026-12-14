@@ -1,0 +1,74 @@
+# ============================================================
+# ASSISTEN PLENGER — .gitignore (Node.js + React + Tauri v2)
+# ============================================================
+
+# 1. Secrets, Credentials & Local Sessions (NEVER commit)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+google.json
+**/google.json
+*client_secret*.json
+*.pem
+*.key
+*.crt
+*.p12
+config.json
+desktop-overlay/config.json
+
+# Local database dumps & SQLite files (keep backend/src/database/migrations/*.sql)
+*.db
+*.sqlite
+*.sqlite3
+*.dump.sql
+backup*.sql
+dump*.sql
+
+# 2. Node.js / Frontend Dependencies & Build Artifacts
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+**/build/
+.vite/
+**/.vite/
+*.tsbuildinfo
+.turbo/
+.cache/
+
+# 3. Rust & Tauri v2 (desktop-overlay/src-tauri/)
+desktop-overlay/src-tauri/target/
+**/src-tauri/target/
+desktop-overlay/src-tauri/gen/schemas/
+desktop-overlay/releases/
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.deb
+*.zip
+
+# 4. Logs & Runtime Temp Files
+*.log
+logs/
+**/logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pids/
+*.pid
+
+# 5. OS & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
