@@ -88,12 +88,7 @@ npm.cmd run tauri:build    # build installer .exe / .msi
 
 ---
 
-## Catatan Keamanan Sebelum Push ke GitHub
-- **JANGAN pernah meng-commit** `backend/.env`, `google.json`, `config.json` lokal, `sessionid`/cookie bot TikTok, atau `overlay_token` aktif.
-- Jika token overlay atau kredensial sempat terekspos:
-  - Klik **Regenerate Key** di `/stream/desktop-chat` (token lama otomatis ditolak dengan HTTP `401`).
-  - Hapus/ganti sesi bot TikTok di `/stream/profile`.
-  - Rotasi `SESSION_SECRET`, `ENCRYPTION_KEY`, `DISCORD_BOT_TOKEN`, dan OAuth secrets di `backend/.env`.
+
 
 ---
 
